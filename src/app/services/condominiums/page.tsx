@@ -7,7 +7,7 @@ import PillarPageContent from '../_components/PillarPageContent';
 const NAME = 'Condominium Roofing';
 const PATH = '/services/condominiums';
 const DESCRIPTION =
-  'Condominium roofing in Tampa, FL and across Florida, from garden-style communities to high-rise towers, for condo boards and association managers.';
+  'Condominium roofing in Tampa, FL and across Florida, from garden-style communities to high-rise towers, built for condo boards and association managers.';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Condominium Roofing | Quality Roofing, Inc., Tampa FL',

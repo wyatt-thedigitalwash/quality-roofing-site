@@ -119,6 +119,8 @@ const certifiedPartners: CertifiedPartner[] = [
   {
     name: 'Brava Roof Tile',
     certification: 'Brava Certified Installer',
+    logo: '/certificates/brava-certified-installer.webp',
+    alt: 'Brava Roof Tile Certified Installer',
     description:
       'Quality Roofing is a Brava Certified Installer. Brava makes composite slate, shake, and Spanish barrel tile that captures the look of natural materials at a fraction of the weight, with strong impact and wind resistance for Florida conditions. Certified installation gives our clients access to Brava manufacturer warranty coverage.',
   },

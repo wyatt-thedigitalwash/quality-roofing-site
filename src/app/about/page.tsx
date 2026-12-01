@@ -6,7 +6,7 @@ import AboutContent from './AboutContent';
 export const metadata: Metadata = pageMetadata({
   title: "About Us | Quality Roofing, Inc., Tampa FL",
   description:
-    "Meet Quality Roofing, Inc., a licensed, state-certified roofing and general contracting company headquartered in Tampa, FL and serving all of Florida since 1994.",
+    "Meet Quality Roofing, Inc., a licensed, state-certified roofing and general contracting company based in Tampa, FL and serving all of Florida since 1994.",
   path: '/about',
 });
 

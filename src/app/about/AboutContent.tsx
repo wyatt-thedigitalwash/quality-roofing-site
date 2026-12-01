@@ -169,7 +169,7 @@ function PresidentsMessage() {
         <div
           className={`${anim(isVisible)}`}
         >
-          <span className="block text-[8rem] leading-[0.6] font-normal text-[#154D29]/15 font-[family-name:var(--font-dm-serif)] select-none">
+          <span aria-hidden="true" className="block text-[8rem] leading-[0.6] font-normal text-[#154D29]/15 font-[family-name:var(--font-dm-serif)] select-none">
             &ldquo;
           </span>
         </div>
@@ -296,6 +296,7 @@ const certLogos = [
   { src: '/certificates/owens-corning-preferred-contractor-logo.webp', alt: 'Owens Corning Preferred Contractor' },
   { src: '/certificates/polyglass-preferred-customer.avif', alt: 'Polyglass Preferred Customer' },
   { src: '/certificates/SIKA.webp', alt: 'Certified SIKA Applicator' },
+  { src: '/certificates/brava-certified-installer.webp', alt: 'Brava Roof Tile Certified Installer' },
 ];
 
 function LicensesCerts() {

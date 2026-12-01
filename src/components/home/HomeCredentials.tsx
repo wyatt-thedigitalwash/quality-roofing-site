@@ -28,6 +28,7 @@ const certLogos = [
   { src: '/certificates/owens-corning-preferred-contractor-logo.webp', alt: 'Owens Corning Preferred Contractor' },
   { src: '/certificates/polyglass-preferred-customer.avif', alt: 'Polyglass Preferred Customer' },
   { src: '/certificates/SIKA.webp', alt: 'Certified SIKA Applicator' },
+  { src: '/certificates/brava-certified-installer.webp', alt: 'Brava Roof Tile Certified Installer' },
 ];
 
 function AwardText({ award }: { award: { title: string; detail: string } }) {
@@ -52,7 +53,7 @@ export default function HomeCredentials() {
         </Reveal>
 
         <Reveal className="mt-12">
-          <div className="flex flex-wrap items-center justify-between gap-y-10">
+          <div className="flex flex-wrap items-center justify-center gap-y-10">
             {certLogos.map((logo) => (
               <div key={logo.alt} className="flex w-1/3 items-center justify-center lg:w-auto lg:flex-1">
                 <Image

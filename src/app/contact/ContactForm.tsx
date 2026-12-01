@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { Field, SelectField, TextField, borderFor, controlBase } from './FormFields';
 
 type Status = 'idle' | 'sending' | 'success' | 'error';
@@ -27,6 +27,12 @@ export default function ContactForm() {
   const [status, setStatus] = useState<Status>('idle');
   const [submitError, setSubmitError] = useState('');
   const [errors, setErrors] = useState<FieldErrors>({});
+  const successRef = useRef<HTMLDivElement>(null);
+
+  // The form is replaced on success, so move focus to the confirmation instead of losing it.
+  useEffect(() => {
+    if (status === 'success') successRef.current?.focus();
+  }, [status]);
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -77,7 +83,7 @@ export default function ContactForm() {
 
   if (status === 'success') {
     return (
-      <div role="status" className="rounded-lg bg-[#154D29]/5 p-8 text-center">
+      <div ref={successRef} tabIndex={-1} role="status" className="rounded-lg bg-[#154D29]/5 p-8 text-center focus:outline-none">
         <h3 className="text-2xl font-normal text-[#154D29] font-[family-name:var(--font-dm-serif)]">
           Thank You
         </h3>

@@ -147,12 +147,15 @@ function ProjectGallery() {
   }
 
   return (
-    <section aria-label="Project gallery" className="bg-white pt-28 lg:pt-40 pb-28 lg:pb-40 px-4 sm:px-6 lg:px-8">
+    <section aria-labelledby="project-gallery-heading" className="bg-white pt-28 lg:pt-40 pb-28 lg:pb-40 px-4 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-7xl space-y-5">
         <FeaturedProjectSpotlight
           image="/assets/hutchinson-house-finished-roof-aerial-tampa.webp"
           imageAlt="Aerial view of the completed Hutchinson House roof on a brick-paved street corner in Tampa"
         />
+        <h2 id="project-gallery-heading" className="sr-only">
+          Project Gallery
+        </h2>
         {rows.map((row, rowIdx) => (
           <GalleryRow key={rowIdx} projects={row} />
         ))}

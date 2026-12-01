@@ -63,6 +63,7 @@ export const businessSchema = {
   telephone: '+1-813-620-4797',
   email: 'info@quality-roofing.com',
   faxNumber: '+1-813-626-1756',
+  priceRange: '$$',
   foundingDate: '1994',
   address: {
     '@type': 'PostalAddress',

@@ -58,6 +58,12 @@ export default function Header() {
                   className="relative group"
                   onMouseLeave={() => setDropdownDismissed(false)}
                   onFocus={() => setDropdownDismissed(false)}
+                  onKeyDown={(event) => {
+                    if (event.key !== 'Escape') return;
+                    // Return focus to the Services link before hiding, so focus is never left inside a hidden menu.
+                    event.currentTarget.querySelector('a')?.focus();
+                    setDropdownDismissed(true);
+                  }}
                 >
                   <Link
                     href={link.href}
