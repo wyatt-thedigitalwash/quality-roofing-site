@@ -206,7 +206,7 @@ function PresidentsMessage() {
           className={`mt-10 flex items-center gap-4 ${anim(isVisible)}`}
         >
           <Image
-            src="/assets/team/richard-jenkins-headshot-quality-roofing.webp"
+            src="/assets/team/richard-jenkins-headshot-quality-roofing-v2.webp"
             alt="Richard C. Jenkins, Chief Executive Officer and Owner of Quality Roofing, Inc."
             width={96}
             height={96}

@@ -26,11 +26,11 @@ export default function HomeTeam() {
           </Reveal>
         </div>
 
-        <ul className="mt-12 grid grid-cols-2 gap-x-5 gap-y-8 sm:gap-x-6 md:grid-cols-3 lg:grid-cols-5">
+        <ul className="mt-12 grid grid-cols-2 gap-x-5 gap-y-8 sm:gap-x-6 md:grid-cols-4">
           {homeTeamHighlight.map((member, i) => (
             <li
               key={member.name}
-              // Keep the two-column mobile grid even: drop an odd last card (Chris Brooks) below 768px
+              // Keep the two-column mobile grid even: drop an odd last card below 768px
               className={homeTeamHighlight.length % 2 === 1 && i === homeTeamHighlight.length - 1 ? 'hidden md:block' : undefined}
             >
               <Reveal delay={i * 80}>
@@ -40,7 +40,7 @@ export default function HomeTeam() {
                       src={member.photo}
                       alt={`${member.name}, ${member.title} at Quality Roofing, Inc.`}
                       fill
-                      sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 20vw"
+                      sizes="(max-width: 768px) 50vw, 25vw"
                       className="object-cover"
                     />
                   )}
