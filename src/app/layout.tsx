@@ -30,6 +30,8 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
+  // Same token as the old WordPress site, so the existing Search Console property stays verified.
+  verification: { google: "WHpdn0qlpOyA_0-gdbBldnyh9yxRU7Vz5B_8MuMRucU" },
   icons: {
     icon: [{ url: "/favicon.ico", sizes: "16x16 32x32" }],
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
